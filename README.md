@@ -2,13 +2,19 @@
 
 AI models that play *Slay the Spire 2*, trained at home on one graphics card.
 
-**Status:** the first release is on its way: a Dread mode model for the Silent.
+## Models
 
-## The first model, in short
+| Model | Plays | Win rate | Before (SpireNet v2.2) | Download |
+|---|---|---|---|---|
+| Silent Dread v1 | Silent, Dread mode | **45.7%** | 37.7% | [Release](https://github.com/autumnfallenwang/homespire/releases/tag/silent-dread-v1) |
 
-- It starts from [SpireNet](https://github.com/YuuLuo/spirenet)'s Silent model and trains further in Dread mode, Ascension 10.
-- It plays the real game rules and sees only what a player can see.
-- Results and the model file will be on the [Releases](https://github.com/autumnfallenwang/homespire/releases) page.
+Win rates are from 1,000 new Dread games per model, on the same seeds. The model plays without search and without save and reload, and it sees only what a player can see.
+
+## How to use
+
+1. Install [SpireAdvisor](https://github.com/YuuLuo/spire-advisor).
+2. Download the `.pt` file and put it in SpireAdvisor's models folder. In the game, the "Open Models Folder" button opens it.
+3. Start a Dread run with the Silent. With the model setting on "auto", SpireAdvisor picks this model by itself.
 
 ## Thanks
 
