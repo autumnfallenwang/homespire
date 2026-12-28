@@ -1,0 +1,6 @@
+# Model files go on the Releases page
+*.pt
+
+# Never add game files
+*.dll
+*.pck
