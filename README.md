@@ -16,6 +16,6 @@ This builds on [SpireNet](https://github.com/YuuLuo/spirenet) and [SpireAdvisor]
 
 ## License
 
-[MIT](LICENSE). SpireNet's license is in [LICENSE-spirenet.txt](LICENSE-spirenet.txt).
+[MIT](LICENSE), the same as SpireNet.
 
 This is a fan project. *Slay the Spire 2* belongs to Mega Crit, and no game files are included here.
