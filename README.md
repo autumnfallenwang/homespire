@@ -4,9 +4,9 @@ AI models that play *Slay the Spire 2*, trained at home on one graphics card.
 
 ## Models
 
-| Model | Plays | Win rate | Before (SpireNet v2.2) | Download |
+| Model | Win rate | Based on | Its win rate | Download |
 |---|---|---|---|---|
-| Silent Dread v1 | Silent, Dread mode | **45.7%** | 37.7% | [Release](https://github.com/autumnfallenwang/homespire/releases/tag/silent-dread-v1) |
+| Silent, Dread mode | **45.7%** | SpireNet v2.2 | 37.7% | [homespire v0.1](https://github.com/autumnfallenwang/homespire/releases/tag/v0.1) |
 
 Win rates are from 1,000 new Dread games per model, on the same seeds. The model plays without search and without save and reload, and it sees only what a player can see.
 
